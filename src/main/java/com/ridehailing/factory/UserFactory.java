@@ -1,8 +1,6 @@
 package com.ridehailing.factory;
 
 import com.ridehailing.model.User;
-import com.ridehailing.model.Driver;
-import com.ridehailing.model.Passenger;
 
 public class UserFactory {
 
@@ -15,9 +13,9 @@ public class UserFactory {
             user.setRole("DRIVER");
             return user;
         } else if (role.equalsIgnoreCase("PASSENGER")) {
-            Passenger passenger = new Passenger();
-            passenger.setRole("PASSENGER");
-            return passenger;
+            User user = new User();
+            user.setRole("PASSENGER");
+            return user;
         }
         return null;
     }

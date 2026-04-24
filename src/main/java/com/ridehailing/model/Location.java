@@ -13,7 +13,7 @@ import java.util.UUID;
 @Builder
 public class Location {
     @Id
-    @GeneratedValue(strategy = GenerationType.AUTO)
+    @GeneratedValue(strategy = GenerationType.UUID)
     private UUID id;
 
     private Double latitude;
